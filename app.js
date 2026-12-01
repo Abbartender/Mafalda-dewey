@@ -2,7 +2,7 @@
 const SECTIONS = [
   { title: 'Animarnos a preguntar', short: 'Preguntar', color: '#D7262B', doodle: 'question', kids: [
     ['leon', 'León', '¿Alguna vez se preguntaron por qué los grandes siempre tienen respuestas?'],
-    ['lolo', 'Lorenzo', '¿Y si los chicos también podemos hacernos preguntas importantes?'],
+    ['lolo', 'Lorenzo', '¿Y si los chicos y chicas también podemos hacernos preguntas importantes?'],
     ['fede', 'Federica', '¿Hace falta saber todas las respuestas para empezar a pensar?'],
     ['emilia', 'Emilia', '¿Aprender es solamente saber cosas o también animarse a preguntar?'] ] },
   { title: 'Descubrir el mundo: Ciencias', short: 'Ciencias', color: '#3B9A4A', doodle: 'plant', kids: [
@@ -26,8 +26,8 @@ const SECTIONS = [
   { title: 'Vivir con otros', short: 'Convivencia', color: '#C2408A', doodle: 'hearts', kids: [
     ['noa', 'Noa', '¿Todas las familias son iguales?'],
     ['joaco', 'Joaquín', '¿Ser diferentes significa que somos menos importantes?'],
-    ['luchi', 'Luciano', '¿Qué podemos aprender de alguien que piensa diferente a nosotros?'],
-    ['lucca', 'Lucca', '¿Por qué es importante escuchar y respetar las ideas de los demás?'],
+    ['luchi', 'Luciano', '¿Qué podemos aprender de alguien que piensa diferente?'],
+    ['lucca', 'Lucca', '¿Por qué es importante escuchar y respetar las ideas de los y las demás?'],
     ['ana', 'Ana', '¿Cómo podemos construir un mundo donde todas las personas tengan las mismas oportunidades?'] ] },
   { title: 'La gran pregunta: ¿qué mundo queremos?', short: '¿Qué mundo queremos?', color: '#7A4FB0', doodle: 'globe', kids: [
     ['tomas', 'Tomás', '¿Por qué hay personas que no tienen las mismas oportunidades?'],
