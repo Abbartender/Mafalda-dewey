@@ -123,3 +123,9 @@ body{
 .back .end{top:24cqh;left:10cqw;right:10cqw;text-align:center;font-family:'Gochi Hand';font-size:9cqw;line-height:1.05}
 .back .globe{left:50%;transform:translateX(-50%);top:54cqh;width:30cqw;height:30cqw}
 .back .small{bottom:10cqw;left:0;right:0;text-align:center;font-size:4.4cqw;opacity:.7}
+
+/* Mayúscula sostenida en diálogos y títulos */
+.pg, .pg *{text-transform:uppercase}
+/* las mayúsculas ocupan más: achico un poco para que los globos no tapen a los chicos */
+.bub .q{font-size:.88em}
+.bigq{font-size:6.6cqw}
