@@ -1,0 +1,37 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Pensar el Mundo · Primer Grado 2026</title>
+<meta name="description" content="Revista de preguntas de Primer Grado 2026: Mafalda, pensar el mundo.">
+<meta name="theme-color" content="#2b2420">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><circle cx='50' cy='45' r='34' fill='%238EC5E8' stroke='%231d1d1d' stroke-width='6'/><path d='M50 79v12M30 93h40' stroke='%231d1d1d' stroke-width='7'/></svg>">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Gochi+Hand&family=Patrick+Hand&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="bar top">
+    <span class="brand">Pensar el Mundo <small>· Primer Grado 2026</small></span>
+  </header>
+
+  <main class="desk">
+    <div class="book-wrap">
+      <div id="book"></div>
+    </div>
+    <p class="hint" id="hint">Tocá la esquina de la página o arrastrala para darla vuelta</p>
+  </main>
+
+  <nav class="bar bottom" aria-label="Navegación de la revista">
+    <button id="prev" aria-label="Página anterior">‹</button>
+    <span id="counter" aria-live="polite">Tapa</span>
+    <button id="next" aria-label="Página siguiente">›</button>
+    <button id="fs" class="fs" aria-label="Pantalla completa">⛶</button>
+  </nav>
+
+  <script src="https://cdn.jsdelivr.net/npm/page-flip@2.0.7/dist/js/page-flip.browser.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
