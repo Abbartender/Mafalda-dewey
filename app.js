@@ -23,7 +23,7 @@ const SECTIONS = [
     ['regina', 'Regina', '¿Equivocarnos significa que no sabemos o que todavía estamos aprendiendo?'],
     ['alfon', 'Alfonso', '¿Dónde encontramos matemática en nuestra vida cotidiana?'] ],
     after: '¡Cuántas cosas descubrimos! Pero ¿de qué sirve aprender si no usamos lo que sabemos para comprender y mejorar el mundo?' },
-  { title: 'Vivir con otros', short: 'Convivencia', color: '#C2408A', doodle: 'hearts', kids: [
+  { title: 'Vivir con otros/as', short: 'Convivencia', color: '#C2408A', doodle: 'hearts', kids: [
     ['noa', 'Noa', '¿Todas las familias son iguales?'],
     ['joaco', 'Joaquín', '¿Ser diferentes significa que somos menos importantes?'],
     ['luchi', 'Luciano', '¿Qué podemos aprender de alguien que piensa diferente?'],
